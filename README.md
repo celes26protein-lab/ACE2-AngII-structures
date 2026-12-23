@@ -8,9 +8,10 @@ Angiotensin I/II system, as described in our published paper
 
 | File | Description |
 |---|---|
-| `receptor/ACE2_1R42.pdb` | Human ACE2, PDB ID [1R42](https://www.rcsb.org/structure/1R42), non-essential ligands removed, catalytic Zn²⁺ retained |
-| `ligands/AngI.pdb` | Angiotensin I (DRVYIHPFHL), energy-minimized |
-| `ligands/AngII.pdb` | Angiotensin II (DRVYIHPF), energy-minimized |
+| `receptor_ACE2/1R42.pdb` | Human ACE2, PDB ID [1R42](https://www.rcsb.org/structure/1R42), non-essential ligands removed, catalytic Zn²⁺ retained |
+| `ligands_Angiotensin/AngI.pdb` | Angiotensin I (DRVYIHPFHL), energy-minimized |
+| `ligands_Angiotensin/AngII.pdb` | Angiotensin II (DRVYIHPF), energy-minimized |
+| `ACE2-AngII-neurosnap_structure/` | Raw NeuroSnap output (`AngI.sdf`, `AngII.sdf`) |
 
 ## Sequences
 
