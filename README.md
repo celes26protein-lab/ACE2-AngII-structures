@@ -22,13 +22,9 @@ Angiotensin I/II system, as described in our published paper
 
 ## Methods
 
-The structure of human ACE2 (PDB ID: 1R42) was obtained from the Protein
-Data Bank with non-essential ligands removed, while retaining the catalytic
-Zn²⁺ ion. Ang II and Ang I were generated using the
-[NeuroSnap platform](https://neurosnap.ai) (raw output available in the
-[ACE2-AngII-neurosnap-structures](https://github.com/https://github.com/celes26protein-lab/ACE2-AngII-neurosnap-structures)
-repository) and subjected to energy minimization prior to docking. The
-minimized structures in this repository are the ones used for docking.
+Ang II and Ang I were generated using the [NeuroSnap platform](https://neurosnap.ai)
+(raw output in `ACE2-AngII-neurosnap_structure/`) and subjected to energy
+minimization prior to docking.
 
 ## Citation
 
